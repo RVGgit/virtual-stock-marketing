@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "113871647976",
+    "project_id": "virtualtradeai",
+    "storage_bucket": "virtualtradeai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:113871647976:android:bf4463243d2c2addd0055d",
+        "android_client_info": {
+          "package_name": "com.example.mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJJBY5FOezqLagNeGKpmNiw-bBfT7SttU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
